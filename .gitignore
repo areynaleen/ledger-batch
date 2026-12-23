@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# Local H2 database and runtime data
+data/
+*.mv.db
+*.trace.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
